@@ -1,0 +1,15 @@
+convokit
+pandas
+numpy
+scikit-learn
+spacy
+textstat
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+black
+ruff
+isort
+pre-commit
+pytest
