@@ -4,6 +4,11 @@ numpy
 scikit-learn
 spacy
 textstat
+sentence-transformers
+transformers
+datasets
+torch
+xgboost
 matplotlib
 seaborn
 jupyterlab

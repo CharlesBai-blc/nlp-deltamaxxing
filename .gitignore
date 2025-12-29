@@ -1,20 +1,40 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
 *.egg-info/
+*.egg
 dist/
 build/
+.Python
 
 # Environments
 .env
 .venv
+venv/
+env/
+ENV/
+
+# Jupyter Notebooks
+# Allow notebooks in notebooks/ directory, but exclude checkpoints
 .ipynb_checkpoints/
 
-# Data
-data/raw/
+# Data (keep structure, exclude files)
 data/processed/
+data/external/
+data/raw/*
 
-# OS / editor
+# Models (trained models are large)
+/models/
+
+# IDE / Editor
 .DS_Store
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db

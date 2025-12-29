@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmv-delta"
+version = "0.1.0"
+description = "Predicting persuasion success in ChangeMyView"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "convokit",
+    "textstat",
+    "sentence-transformers",
+    "spacy",
+    "transformers",
+    "torch",
+    "xgboost",
+    "matplotlib",
+    "seaborn",
+    "datasets",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "jupyter",
+    "jupyterlab",
+    "ipykernel",
+    "black",
+    "ruff",
+    "isort",
+    "pre-commit",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+exclude = ["notebooks"]
+
+[tool.isort]
+profile = "black"
+
